@@ -1,0 +1,98 @@
+D 2026-12-19 11:18:33.647629 [EQLib] Logging initialized
+D 2026-12-19 11:18:33.647774 [EQLib] Initializing hooks
+I 2026-12-19 11:18:33.647806 [EQLib] Initializing EQGraphics
+I 2026-12-19 11:18:36.283474 [EQLib] Initializing EQMain
+D 2026-12-19 11:18:36.283834 [MQ] Initializing Login Detours
+I 2026-12-19 11:18:36.636790 [MQ] Toggle console keybind: ctrl+`
+I 2026-12-19 11:18:36.637073 [MQ] Creating ImGui Context
+I 2026-12-19 11:18:36.646305 [MQ] Using ImGui configuration file: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Config\MacroQuest_Overlay.ini
+I 2026-12-19 11:18:36.646459 [MQ] Using ImGui log file: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Logs\MacroQuest_Overlay.log
+D 2026-12-19 11:18:36.701016 [MQ] Initializing module: CrashHandler
+D 2026-12-19 11:18:36.701049 [MQ] Initializing module: FrameLimiter
+D 2026-12-19 11:18:36.701940 [MQ] Initializing module: InputAPI
+D 2026-12-19 11:18:36.702073 [MQ] Initializing module: DeveloperTools
+D 2026-12-19 11:18:36.703154 [MQ] Initializing module: Windows
+D 2026-12-19 11:18:36.703659 [MQ] Initializing module: ImGuiAPI
+D 2026-12-19 11:18:36.703918 [MQ] Initializing module: Spells
+D 2026-12-19 11:18:36.703985 [MQ] Initializing module: DataAPI
+D 2026-12-19 11:18:36.704002 [MQ] Initializing module: ActorAPI
+D 2026-12-19 11:18:36.704012 [MQ] Initializing module: GroundSpawns
+D 2026-12-19 11:18:36.704023 [MQ] Initializing module: Spawns
+D 2026-12-19 11:18:36.731305 [MQ] Initializing module: Items
+D 2026-12-19 11:18:36.731884 [MQ] Initializing module: PostOffice
+D 2026-12-19 11:18:36.731989 [MQ] Initializing module: DisplayHook
+D 2026-12-19 11:18:36.732250 [MQ] Initializing module: EmuExtensions
+D 2026-12-19 11:18:36.864113 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2autologin.DLL
+D 2026-12-19 11:18:36.864141 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2chatwnd.DLL
+D 2026-12-19 11:18:36.864153 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2custombinds.DLL
+D 2026-12-19 11:18:36.864164 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2eqbugfix.DLL
+D 2026-12-19 11:18:36.864175 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2itemdisplay.DLL
+D 2026-12-19 11:18:36.864214 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2labels.DLL
+D 2026-12-19 11:18:36.864225 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2lua.DLL
+D 2026-12-19 11:18:36.864237 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2map.DLL
+D 2026-12-19 11:18:36.864247 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2cast.DLL
+D 2026-12-19 11:18:36.864259 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\MQ2TargetInfo.DLL
+D 2026-12-19 11:18:36.864270 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2netbots.DLL
+D 2026-12-19 11:18:36.864281 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2nav.DLL
+D 2026-12-19 11:18:36.864293 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\d3dx9_43.dll
+D 2026-12-19 11:18:36.864304 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2moveutils.DLL
+D 2026-12-19 11:18:36.864343 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\MQ2Exchange.DLL
+D 2026-12-19 11:18:36.864355 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2advpath.DLL
+D 2026-12-19 11:18:36.864367 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2linkdb.DLL
+D 2026-12-19 11:18:36.864381 [MQ] Module loaded: C:\WINDOWS\SYSTEM32\Secur32.dll
+D 2026-12-19 11:18:36.864393 [MQ] Module loaded: C:\WINDOWS\SYSTEM32\IPHLPAPI.DLL
+D 2026-12-19 11:18:36.864405 [MQ] Module loaded: C:\WINDOWS\SYSTEM32\bcrypt.dll
+D 2026-12-19 11:18:36.864417 [MQ] Module loaded: C:\WINDOWS\SYSTEM32\SSPICLI.DLL
+D 2026-12-19 11:18:36.864428 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2debuffs.DLL
+D 2026-12-19 11:18:36.864439 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2xtarinfo.DLL
+D 2026-12-19 11:18:36.864450 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2groupinfo.DLL
+D 2026-12-19 11:18:36.864468 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\MQ2Twist.DLL
+D 2026-12-19 11:18:36.864480 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2mono.DLL
+D 2026-12-19 11:18:36.864491 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\mono-2.0-sgen.dll
+D 2026-12-19 11:18:36.864501 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2hotkeycasting.DLL
+I 2026-12-19 11:18:36.865312 [MQ] MacroQuest Loaded.
+I 2026-12-19 11:18:36.929793 [MQ] IDirect3DDevice9::EndScene: TestCooperativeLevel was successful, reacquiring device.
+D 2026-12-19 11:18:36.929985 [MQ] MQGraphicsEngine: InvalidateDeviceObjects
+D 2026-12-19 11:18:36.929998 [MQ] MQGraphicsEngine: CreateDeviceObjects
+I 2026-12-19 11:18:36.954647 [MQ] Received crashpad pipe name: \\.\pipe\crashpad_17416_DBMIVMYIXYJMDIEF
+I 2026-12-19 11:18:36.955646 [MQ] Enabling shared crash reporter. Crash report guid: 4c162f8d-16d5-47be-b569-03a720fe7628
+D 2026-12-19 11:19:02.067692 [MQ] Module loaded: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Plugins\mq2rwarp.DLL
+I 2026-12-19 11:19:12.356074 [MQ] IDirect3DDevice9::Reset hook: device instance is the acquired device.
+D 2026-12-19 11:19:12.356107 [MQ] MQGraphicsEngine: InvalidateDeviceObjects
+D 2026-12-19 11:19:12.421399 [EQLib] Cleaning up EQMain
+D 2026-12-19 11:19:12.421434 [MQ] Removing Login Detours
+I 2026-12-19 11:19:15.896436 [MQ] IDirect3DDevice9::EndScene: TestCooperativeLevel was successful, reacquiring device.
+D 2026-12-19 11:19:15.896468 [MQ] MQGraphicsEngine: CreateDeviceObjects
+I 2026-12-19 11:19:19.465966 [MQ] MQ2Overlay: Resetting overlay
+D 2026-12-19 11:19:19.465990 [MQ] MQGraphicsEngine: InvalidateDeviceObjects
+I 2026-12-19 11:19:19.474949 [MQ] Destroying ImGui Context
+I 2026-12-19 11:19:19.475563 [MQ] Creating ImGui Context
+I 2026-12-19 11:19:19.475830 [MQ] Using ImGui configuration file: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Config\MacroQuest_Overlay.ini
+I 2026-12-19 11:19:19.475842 [MQ] Using ImGui log file: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Logs\MacroQuest_Overlay.log
+I 2026-12-19 11:19:19.627277 [MQ] IDirect3DDevice9::EndScene: TestCooperativeLevel was successful, reacquiring device.
+D 2026-12-19 11:19:19.627421 [MQ] MQGraphicsEngine: InvalidateDeviceObjects
+D 2026-12-19 11:19:19.627436 [MQ] MQGraphicsEngine: CreateDeviceObjects
+W 2026-12-19 11:19:27.410939 [EQLib] A window was created that is not being tracked: 'PotionBeltWnd' at 0x147fc1c
+W 2026-12-19 11:19:27.410972 [EQLib] A window was created that is not being tracked: 'PointMerchantWnd' at 0x16d42f8
+W 2026-12-19 11:19:27.410979 [EQLib] A window was created that is not being tracked: 'NewPointMerchantWnd' at 0x16d40b8
+W 2026-12-19 11:19:27.410984 [EQLib] A window was created that is not being tracked: 'GroupMentorWindow' at 0x16d1670
+W 2026-12-19 11:19:27.410991 [EQLib] A window was created that is not being tracked: 'LeadershipWindow' at 0x16d3be8
+I 2026-12-19 11:19:28.898928 [MQ] MQ2Overlay: Resetting overlay
+D 2026-12-19 11:19:28.898957 [MQ] MQGraphicsEngine: InvalidateDeviceObjects
+I 2026-12-19 11:19:28.899057 [MQ] Destroying ImGui Context
+I 2026-12-19 11:19:28.899580 [MQ] Creating ImGui Context
+I 2026-12-19 11:19:28.901349 [MQ] Using ImGui configuration file: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Config\MacroQuest_Overlay\deletar_Atsiis.ini
+I 2026-12-19 11:19:28.901373 [MQ] Using ImGui log file: C:\Users\dandr\Downloads\E3NextAndMQNextBinary-1.55.25-3.1.4.9\E3NextAndMQNextBinary-1.55.25-3.1.4.9\Logs\MacroQuest_Overlay_deletar_Atsiis.log
+I 2026-12-19 11:19:31.057293 [MQ] IDirect3DDevice9::EndScene: TestCooperativeLevel was successful, reacquiring device.
+D 2026-12-19 11:19:31.057408 [MQ] MQGraphicsEngine: InvalidateDeviceObjects
+D 2026-12-19 11:19:31.057430 [MQ] MQGraphicsEngine: CreateDeviceObjects
+I 2026-12-19 11:19:40.240219 [MQ] MacroQuest Unloading...
+W 2026-12-19 11:19:41.230673 [MQ] Failed to remove detour at 0x75EDDE30: Detour not found
+W 2026-12-19 11:19:41.230715 [MQ] Failed to remove detour at 0x75EDE120: Detour not found
+W 2026-12-19 11:19:41.230759 [MQ] Failed to remove detour at 0x75EDE800: Detour not found
+W 2026-12-19 11:19:41.236118 [MQ] Failed to remove detour at 0xC3C1B0: Detour not found
+I 2026-12-19 11:19:41.239706 [MQ] Destroying ImGui Context
+I 2026-12-19 11:19:41.241545 [MQ] MacroQuest Unloaded.
+D 2026-12-19 11:19:41.241580 [EQLib] Shutting down hooks
+D 2026-12-19 11:19:41.241602 [EQLib] Shutting down EQGraphics
+D 2026-12-19 11:19:41.241779 [MQ] Shutdown completed
